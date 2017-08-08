@@ -1,0 +1,18 @@
+#+TITLE: ox-hugo Wiki
+#+AUTHOR: Kaushal Modi
+This project in unique in the sense that *all documentation* you see
+in this repo is built from =doc/ox-hugo-manual.org= file.  That
+includes the =README.org=, =CONTRIBUTING.org=, and these Wiki pages.
+
+So before running =M-x eless-build= mentioned in the
+[[https://github.com/kaushalmodi/eless/blob/master/CONTRIBUTING.org][Contributing Guide]], you need to:
+#+BEGIN_SRC shell
+cd doc/
+git clone https://github.com/kaushalmodi/eless.wiki.git
+#+END_SRC
+
+If changes are only to this Wiki, I believe you can
+push them directly using =git= or manually edit those here.
+
+/I have to yet figure out how to sync those manual Wiki changes with
+=eless.org=./

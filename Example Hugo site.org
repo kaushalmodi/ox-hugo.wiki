@@ -1,0 +1,9 @@
+#+TITLE: Example Hugo site to test this package
+#+AUTHOR: Kaushal Modi
+A little [[https://github.com/kaushalmodi/ox-hugo/tree/master/example-site][example-site]] with bare-bones "theme" is used to live-test the
+package (you'll know why theme is double-quoted once you try out the
+example-site on =hugo=.. it's not for visuals.. just for testing :)).
+
+Check out the [[https://raw.githubusercontent.com/kaushalmodi/ox-hugo/master/example-site/content-org/all-posts.org][example single Org file]]. That is created for testing various
+Org->Hugo content and meta-data translation features. [[https://github.com/kaushalmodi/ox-hugo/tree/master/example-site/content/posts][Here]] are the
+exported Markdown files.
