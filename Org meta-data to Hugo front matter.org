@@ -2,13 +2,16 @@
 #+AUTHOR: Kaushal Modi
 Many Hugo front matter variables get set implicitly using the
 meta-data parsed from the posts in Org.
-|---------------------------+----------------------------+--------------------------------------|
-| Hugo front matter (TOML)  | Org                        | Org description                      |
-|---------------------------+----------------------------+--------------------------------------|
-| =title = "foo"​=           | =* foo=                    | Heading                              |
-| =date = 2017-07-24=       | =:EXPORT_DATE: 2017-07-24= | Subtree property                     |
-| =tags = ["abc", "def"]=   | =* foo :abc:def:=          | Heading tags                         |
-| =categories = ["x", "y"]= | =* foo :@x:@y:=            | Heading tags with =@= prefix         |
-| =draft = true=            | =* TODO foo=               | Heading set to TODO (or DRAFT)       |
-| =draft = false=           | =* foo=                    | Heading *not* set to TODO (or DRAFT) |
-|---------------------------+----------------------------+--------------------------------------|
+|----------------------------------+------------------------------------+-----------------------------------------------------|
+| Hugo front matter (TOML)         | Org                                | Org description                                     |
+|----------------------------------+------------------------------------+-----------------------------------------------------|
+| =title = "foo"​=                  | =* foo=                            | Heading                                             |
+| =date = 2017-07-24=              | =:EXPORT_DATE: 2017-07-24=         | Subtree property (or =#+DATE:=)                     |
+| =tags = ["abc", "def"]=          | =* foo :abc:def:=                  | Heading tags                                        |
+| =categories = ["x", "y"]=        | =* foo :@x:@y:=                    | Heading tags with =@= prefix                        |
+| =draft = true=                   | =* TODO foo=                       | Heading set to TODO (or DRAFT)                      |
+| =draft = false=                  | =* foo=                            | Heading *not* set to TODO (or DRAFT)                |
+| =weight = 123=                   | =:EXPORT_HUGO_WEIGHT: auto=        | When set to =auto=, weight is auto-calculated.      |
+| =weight = 123= (in =[menu.foo]=) | =:EXPORT_HUGO_MENU: :menu foo=     | Menu weight is auto-calculated unless specified.    |
+| =lastmod = <current date>=       | =:EXPORT_HUGO_AUTO_SET_LASTMOD: t= | Subtree property (or =#+HUGO_AUTO_SET_LASTMODE: t=) |
+|----------------------------------+------------------------------------+-----------------------------------------------------|
