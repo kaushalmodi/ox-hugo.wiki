@@ -11,6 +11,8 @@
 [[How do I try ox-hugo on my site?]]
 
 ## Example
+[[Screenshot]]
+
 [[Example Hugo site]]
 
 # Org to Hugo

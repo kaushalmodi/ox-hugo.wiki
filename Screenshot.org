@@ -1,0 +1,3 @@
+#+TITLE: Screenshot
+#+AUTHOR: Kaushal Modi
+[[https://raw.githubusercontent.com/kaushalmodi/ox-hugo/master/doc/images/org-md.png][https://raw.githubusercontent.com/kaushalmodi/ox-hugo/master/doc/images/org-md.png]]
