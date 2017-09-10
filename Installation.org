@@ -1,0 +1,3 @@
+#+TITLE: Installation
+#+AUTHOR: Kaushal Modi
+This package requires emacs 24.5+ and Org 9.0+. It is available on Melpa.

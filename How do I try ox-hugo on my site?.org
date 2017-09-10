@@ -1,0 +1,17 @@
+#+TITLE: How do I try =ox-hugo= on my site?
+#+AUTHOR: Kaushal Modi
+1. =cd= to your Hugo site base directory -- the one that contains the
+   =config.toml= (or =config.yaml= or =config.json=).
+2. Start the =hugo server= in that directory:
+   #+BEGIN_EXAMPLE
+      hugo server -D --navigateToChanged
+   #+END_EXAMPLE
+   - =--navigateToChanged= requires Hugo 0.25+.
+3. Above command will mention the localhost where the site is
+   served. Open that in your browser.
+4. Create a separate directory for Org content in the Hugo site base
+   directory. You can name it anything, but I prefer to name it
+   =content-org= ([[https://github.com/kaushalmodi/ox-hugo/tree/master/example-site][Example 1 -- =ox-hugo= example site]], [[https://gitlab.com/kaushalmodi/kaushalmodi.gitlab.io][Example 2 -- My
+   blog]]).
+5. Create an Org file in there and follow the *Usage* section to
+   export it.
