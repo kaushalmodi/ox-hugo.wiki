@@ -1,0 +1,7 @@
+#+TITLE:
+#+AUTHOR: Kaushal Modi
+* 0.1.1
+- Use CLOSED log drawer info if available to set the date in
+  front-matter [[[https://github.com/kaushalmodi/ox-hugo/issues/68][68]]].
+- Code optimization: Use of =org-entry-get= at places instead of
+  maintaining global variables.

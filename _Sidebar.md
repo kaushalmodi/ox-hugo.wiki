@@ -26,6 +26,8 @@
 [[Org Capture Setup]]
 
 # Meta
+[[Changelog]]
+
 [[Contributing Guide]]
 
 [[Debug]]
