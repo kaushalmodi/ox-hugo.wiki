@@ -1,0 +1,19 @@
+#+TITLE: Screenshots
+#+AUTHOR: Kaushal Modi
+* One post per Org subtree (preferred)
+[[https://raw.githubusercontent.com/kaushalmodi/ox-hugo/master/doc/images/one-post-per-subtree.png][https://raw.githubusercontent.com/kaushalmodi/ox-hugo/master/doc/images/one-post-per-subtree.png]]
+- Files in above screenshot :: [[https://raw.githubusercontent.com/kaushalmodi/ox-hugo/master/example-site/content-org/screenshot-subtree-export-example.org][Org]] -> [[https://raw.githubusercontent.com/kaushalmodi/ox-hugo/master/example-site/content/writing-hugo-blog-in-org-subtree-export.md][Markdown]]
+* One post per Org file
+[[https://raw.githubusercontent.com/kaushalmodi/ox-hugo/master/doc/images/one-post-per-file.png][https://raw.githubusercontent.com/kaushalmodi/ox-hugo/master/doc/images/one-post-per-file.png]]
+- Files in above screenshot :: [[https://raw.githubusercontent.com/kaushalmodi/ox-hugo/master/example-site/content-org/writing-hugo-blog-in-org-file-export.org][Org]] -> [[https://raw.githubusercontent.com/kaushalmodi/ox-hugo/master/example-site/content/writing-hugo-blog-in-org-file-export.md][Markdown]]
+* Editorial
+The preferred way to organize the posts is as Org subtrees (also the
+main reason to write this package, as nothing like that was out there)
+as it makes the meta-data management for Hugo front-matter pretty
+effortless.
+
+If you are a /one Org-file per post/ type of a person, that flow works
+too! Just note that in this flow many of those =#+HUGO_= properties
+need to be managed manually.. just as one would manage the front-matter
+in Markdown files --- See the Org versions in the above screenshots for
+comparison.

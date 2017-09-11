@@ -11,7 +11,7 @@ complete feature-set. Org also allows stuff like:
 - ..
 
 Using Org for content writing allows using in-built Org features to
-translate to Hugo front matter:
+translate to Hugo front-matter:
 
 - Org uses an outline structure and can inherit meta data (tags and
   properties) from one subtree to children subtrees.

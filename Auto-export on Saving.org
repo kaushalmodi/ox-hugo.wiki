@@ -18,8 +18,8 @@ Well.. you can do that with a minor 1-time setup.
    case you add any Org footnotes, they go directly to that section
    you created. Otherwise, in the absence of an existing /Footnotes/
    heading, Org would create a new /Footnotes/ heading *at the end of
-   the file* -- so the /Local Variables/ will then no longer be at the
-   end of the file (and so they will stop working).
+   the file* -- so the /Local Variables/ heading will then no longer be
+   at the end of the file.
 2. Then save the file, and do =revert-buffer=.
 3. You will be prompted to add that =eval= line to your /Customize/
    setup, hit =!= to permanently save that setting and prevent future

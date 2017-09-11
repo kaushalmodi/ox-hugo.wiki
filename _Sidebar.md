@@ -11,14 +11,14 @@
 [[How do I try ox-hugo on my site?]]
 
 ## Example
-[[Screenshot]]
+[[Screenshots]]
 
 [[Example Hugo site]]
 
 # Org to Hugo
 [[Formatting]]
 
-[[Org meta-data to Hugo front matter]]
+[[Org meta-data to Hugo front-matter]]
 
 # Enhancements
 [[Auto-export on Saving]]
