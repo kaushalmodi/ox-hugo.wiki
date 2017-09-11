@@ -1,4 +1,4 @@
-#+TITLE: Usage
+#+TITLE:
 #+AUTHOR: Kaushal Modi
 Once the package is installed, you will need to require it so that the
 =ox-hugo= export options are available in the /Org Export Dispatcher/

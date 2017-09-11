@@ -1,4 +1,4 @@
-#+TITLE: Example Hugo site to test this package
+#+TITLE:
 #+AUTHOR: Kaushal Modi
 An [[https://github.com/kaushalmodi/ox-hugo/tree/master/example-site][example-site]] with bare-bones "theme" is used to live-test the
 package --- you'll know why theme is double-quoted once you try out the

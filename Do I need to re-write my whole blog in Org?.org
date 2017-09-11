@@ -1,4 +1,4 @@
-#+TITLE: Do I need to re-write my whole blog in Org?
+#+TITLE:
 #+AUTHOR: Kaushal Modi
 If you are considering to try out =ox-hugo=, and if you have already
 been using Hugo, it is normal for this thought to cross your mind:

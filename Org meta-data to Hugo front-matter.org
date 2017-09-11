@@ -1,4 +1,4 @@
-#+TITLE: Translation of Org meta-data to Hugo front-matter
+#+TITLE:
 #+AUTHOR: Kaushal Modi
 * For subtree exports (=C-c C-e H H= or =C-c C-e H A=)
 When organizing the posts as Org *subtrees*, many Hugo front-matter

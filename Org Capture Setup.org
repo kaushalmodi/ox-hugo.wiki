@@ -1,4 +1,4 @@
-#+TITLE: Org Capture Setup
+#+TITLE:
 #+AUTHOR: Kaushal Modi
 If you do not want to manually type the =EXPORT_FILE_NAME= and
 =EXPORT_DATE= for each new post, here is an example =org-capture=

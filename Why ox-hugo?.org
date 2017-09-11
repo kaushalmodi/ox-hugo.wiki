@@ -1,4 +1,4 @@
-#+TITLE: Why =ox-hugo=?
+#+TITLE:
 #+AUTHOR: Kaushal Modi
 Using Org just as a markup like Markdown is a miniscule part of its
 complete feature-set. Org also allows stuff like:

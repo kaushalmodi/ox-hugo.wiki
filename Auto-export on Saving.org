@@ -1,4 +1,4 @@
-#+TITLE: Auto-export on Saving
+#+TITLE:
 #+AUTHOR: Kaushal Modi
 Wouldn't it be awesome if you can see the live-preview of your
 Hugo-rendered post each time you saved your post in Org?

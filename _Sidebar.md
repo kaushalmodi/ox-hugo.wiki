@@ -25,5 +25,7 @@
 
 [[Org Capture Setup]]
 
-# Debug
+# Meta
+[[Contributing Guide]]
+
 [[Debug]]

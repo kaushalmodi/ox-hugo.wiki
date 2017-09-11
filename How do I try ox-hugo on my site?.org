@@ -1,4 +1,4 @@
-#+TITLE: How do I try =ox-hugo= on my site?
+#+TITLE:
 #+AUTHOR: Kaushal Modi
 1. =cd= to your Hugo site base directory -- the one that contains the
    =config.toml= (or =config.yaml= or =config.json=).

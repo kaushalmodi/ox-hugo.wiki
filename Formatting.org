@@ -1,4 +1,4 @@
-#+TITLE: Formatting
+#+TITLE:
 #+AUTHOR: Kaushal Modi
 Below table shows the translation of Org markup to Markdown markup in
 the exported =.md= files.

@@ -1,4 +1,4 @@
-#+TITLE: Screenshots
+#+TITLE:
 #+AUTHOR: Kaushal Modi
 * One post per Org subtree (preferred)
 [[https://raw.githubusercontent.com/kaushalmodi/ox-hugo/master/doc/images/one-post-per-subtree.png][https://raw.githubusercontent.com/kaushalmodi/ox-hugo/master/doc/images/one-post-per-subtree.png]]
