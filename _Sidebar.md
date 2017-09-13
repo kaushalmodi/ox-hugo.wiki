@@ -20,6 +20,8 @@
 
 [[Org meta-data to Hugo front-matter]]
 
+[[Image Links]]
+
 # Enhancements
 [[Auto-export on Saving]]
 
