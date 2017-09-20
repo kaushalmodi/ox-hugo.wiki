@@ -11,6 +11,22 @@ exported Markdown files.
 1. Clone this repo.
 2. =cd= to the =example-site/= directory and do:
    #+BEGIN_EXAMPLE
+      make serve
+   #+END_EXAMPLE
+   - *Requires Hugo 0.25+*
+3. Open =http://localhost:1337= in your browser.
+4. In a different terminal, =cd= to the same =example-site/= directory.
+5. Run:
+   #+BEGIN_EXAMPLE
+      make mdtree ORG=content-org/all-posts.org
+   #+END_EXAMPLE
+6. In few seconds, dozens of test posts will get created, with the
+   =hugo server= aided preview in the browser zapping through each new
+   created post.
+* Alternative way
+1. Clone this repo.
+2. =cd= to the =example-site/= directory and do:
+   #+BEGIN_EXAMPLE
       hugo server -D --navigateToChanged
    #+END_EXAMPLE
    - =--navigateToChanged= requires Hugo 0.25+.
