@@ -3,8 +3,8 @@
 Below table shows the translation of Org markup to Markdown markup in
 the exported =.md= files.
 
-See the Org source in [[https://raw.githubusercontent.com/kaushalmodi/ox-hugo/master/example-site/content-org/all-posts.org][=all-posts.org=]] under /Formatting/ -> /General/
-heading and how it exports to Markdown in [[https://raw.githubusercontent.com/kaushalmodi/ox-hugo/master/example-site/content/posts/general-formatting.md][=general-formatting.md=]].
+See the Org source in [[https://raw.githubusercontent.com/kaushalmodi/ox-hugo/master/test/example-site/content-org/all-posts.org][=all-posts.org=]] under /Formatting/ -> /General/
+heading and how it exports to Markdown in [[https://raw.githubusercontent.com/kaushalmodi/ox-hugo/master/test/example-site/content/posts/general-formatting.md][=general-formatting.md=]].
 |--------------------+--------------------------------------------------------------------|
 | Org                | Markdown                                                           |
 |--------------------+--------------------------------------------------------------------|

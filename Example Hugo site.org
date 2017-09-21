@@ -1,21 +1,21 @@
 #+TITLE:
 #+AUTHOR: Kaushal Modi
-An [[https://github.com/kaushalmodi/ox-hugo/tree/master/example-site][example-site]] with bare-bones "theme" is used to live-test the
+An [[https://github.com/kaushalmodi/ox-hugo/tree/master/test/example-site][example-site]] with bare-bones "theme" is used to live-test the
 package --- you'll know why theme is double-quoted once you try out the
 example-site on =hugo=.
 
-Check out the [[https://raw.githubusercontent.com/kaushalmodi/ox-hugo/master/example-site/content-org/all-posts.org][example single Org file]]. That is created for testing various
-Org->Hugo content and meta-data translation features. [[https://github.com/kaushalmodi/ox-hugo/tree/master/example-site/content/posts][Here]] are the
+Check out the [[https://raw.githubusercontent.com/kaushalmodi/ox-hugo/master/test/example-site/content-org/all-posts.org][example single Org file]]. That is created for testing various
+Org->Hugo content and meta-data translation features. [[https://github.com/kaushalmodi/ox-hugo/tree/master/test/example-site/content/posts][Here]] are the
 exported Markdown files.
 * How to try =ox-hugo= on that site?
 1. Clone this repo.
-2. =cd= to the =example-site/= directory and do:
+2. =cd= to the =test/example-site/= directory and do:
    #+BEGIN_EXAMPLE
       make serve
    #+END_EXAMPLE
    - *Requires Hugo 0.25+*
 3. Open =http://localhost:1337= in your browser.
-4. In a different terminal, =cd= to the same =example-site/= directory.
+4. In a different terminal, =cd= to the same =test/example-site/= directory.
 5. Run:
    #+BEGIN_EXAMPLE
       make mdtree ORG=content-org/all-posts.org
@@ -25,7 +25,7 @@ exported Markdown files.
    created post.
 * Alternative way
 1. Clone this repo.
-2. =cd= to the =example-site/= directory and do:
+2. =cd= to the =test/example-site/= directory and do:
    #+BEGIN_EXAMPLE
       hugo server -D --navigateToChanged
    #+END_EXAMPLE
@@ -34,7 +34,7 @@ exported Markdown files.
    served. Open that in your browser.
 4. In emacs, =(require  'ox-hugo)= or evaluate the =ox-hugo.el= from the
    cloned repo.
-5. Open the [[https://raw.githubusercontent.com/kaushalmodi/ox-hugo/master/example-site/content-org/all-posts.org][=all-posts.org=]] file.
+5. Open the [[https://raw.githubusercontent.com/kaushalmodi/ox-hugo/master/test/example-site/content-org/all-posts.org][=all-posts.org=]] file.
 6. =C-c C-e H A= -- That will export *all* subtrees in the file to
    Markdown files.
 7. In few seconds, dozens of test posts will get created, with the
