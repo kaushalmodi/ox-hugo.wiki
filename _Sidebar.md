@@ -28,6 +28,8 @@
 [[Org Capture Setup]]
 
 # Meta
+[[Meta Features]]
+
 [[Changelog]]
 
 [[Contributing Guide]]
