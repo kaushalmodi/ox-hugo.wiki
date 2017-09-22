@@ -1,6 +1,6 @@
 #+TITLE:
 #+AUTHOR: Kaushal Modi
-- =[✓]= Extensive tests! -- [[https://github.com/kaushalmodi/ox-hugo/tree/master/test/example-site/content-org][test/example-site/content-org]]
+- =[✓]= Extensive tests! -- [[https://github.com/kaushalmodi/ox-hugo/tree/master/test/site/content-org][test/site/content-org]]
 - =[✓]= Travis CI Integration -- Checks with emacs versions starting from
   24.4->25.2, with the latest stable version of =org-plus-contrib=.
 - =[✓]= Demo site ([[https://ox-hugo.netlify.com/]]) -- Regenerated after

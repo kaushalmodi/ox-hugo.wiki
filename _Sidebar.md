@@ -13,7 +13,7 @@
 ## Example
 [[Screenshots]]
 
-[[Example Hugo site]]
+[[Test Hugo site]]
 
 # Org to Hugo
 [[Formatting]]
